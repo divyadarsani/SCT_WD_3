@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1a2e;
+    font-family: Arial, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background-color: #16213e;
+    padding: 40px 50px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    width: 400px;
+}
+
+h1 {
+    font-size: 28px;
+    color: #00d4aa;
+    margin-bottom: 25px;
+}
+
+/* mode selection screen */
+#modeSelection p {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+#modeSelection button {
+    background-color: #00d4aa;
+    color: #1a1a2e;
+    border: none;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#modeSelection button:hover {
+    background-color: #00ffcc;
+}
+
+/* status text */
+#statusText {
+    font-size: 17px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* board */
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.cell {
+    background-color: #0f3460;
+    height: 100px;
+    border-radius: 8px;
+    font-size: 42px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cell:hover {
+    background-color: #1a4a80;
+}
+
+.cell.x {
+    color: #00d4aa;
+}
+
+.cell.o {
+    color: #e94560;
+}
+
+/* win highlight */
+.cell.winner {
+    background-color: #00d4aa;
+    color: #1a1a2e;
+}
+
+/* scores */
+.scores {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.score-box {
+    background-color: #0f3460;
+    padding: 12px 20px;
+    border-radius: 8px;
+    min-width: 80px;
+}
+
+.score-box p {
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.score-box span {
+    font-size: 26px;
+    font-weight: bold;
+    color: #00d4aa;
+}
+
+/* buttons */
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btns button {
+    background-color: #00d4aa;
+    color: #1a1a2e;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btns button:hover {
+    background-color: #00ffcc;
+}
